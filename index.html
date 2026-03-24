@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Silayi Ghar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+<h1>SILAYI GHAR</h1>
+
+<img src="Images/logo.jpg"> alt="Silayi Ghar Logo" class="logo">
+
+<nav>
+<a href="#">Home</a>
+<a href="#collection">Collections</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="cart">
+🛒 Cart: <span id="cart-count">0</span>
+</div>
+
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#collection">Collections</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="cart">
+🛒 Cart: <span id="cart-count">0</span>
+</div>
+
+</header>
+
+
+<section class="hero">
+<h2>Grace in Every Thread</h2>
+<p>Discover the new pastel collection for the modern Indian woman.</p>
+<button>Shop Now</button>
+</section>
+
+
+<h2 id="collection">Our Collections</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="Images/farshi.jpg">
+<h3>Farshi Salwar</h3>
+<p>₹1999</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="Images/Greenfarshi.jpg">
+<h3>Greenfarshi</h3>
+<p>₹1499</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="Images/Whitesalwaar.jpg">
+<h3>whitesalwaar set</h3>
+<p>₹2499</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+</div>
+
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📞 Contact Number: <a href="tel:+917752965617">+91 7752965617</a></p>
+
+<p>📷 DM us on Instagram:</p>
+
+<a href="https://instagram.com" target="_blank">
+DM on Instagram
+</a>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Silayi Ghar</p>
+
+</footer>
+
+
+<script>
+
+let count = 0;
+
+function addToCart(){
+
+count++;
+
+document.getElementById("cart-count").innerText = count;
+
+alert("Item added to cart");
+
+}
+
+</script>
+
+
+</body>
+</html>
